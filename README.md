@@ -30,14 +30,6 @@ I don't just write code; I bring designs to life. I specialize in transforming s
 
 ---
 
-### 📊 Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=pierre-malaga-papernest&theme=travelers-theme&hide_border=true&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
-
-[![Pierre's Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs?username=pierre-malaga-papernest&layout=pie)](https://github.com/anuraghazra/github-readme-stats)
-
----
-
 ### 📫 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pierre.malaga@papernest.com)
