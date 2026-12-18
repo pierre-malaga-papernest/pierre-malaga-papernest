@@ -1,4 +1,4 @@
-<img width="2048" height="512" alt="github banner" src="https://github.com/user-attachments/assets/cd985da6-8760-4eaf-98ca-74a87a6959bc" />
+<img width="4096" height="1024" alt="gh_banner_profile" src="https://github.com/user-attachments/assets/2abcf9a5-d512-4c0d-9bc4-bf3198b85d2b" />
 
 
 # Hi there, I'm Pierre Malaga 👋 
